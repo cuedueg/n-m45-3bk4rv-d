@@ -1,118 +1,212 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar" dir="rtl">
+
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <title>تسجيل الدخول</title>
-    <link href="1.css" rel="stylesheet">
-    <link href="Amiri.css" rel="stylesheet">
-    <link href="/Theme/css?v=iz87HA7fFaVJb0b4UQAOMQNb_wmpbHjfPtC40SnnexE1" rel="stylesheet"/>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>الرئيسية</title>
 
+    <link href="/Dashboard/css?v=bFGRqshMovdG-1hQZnEHA-21nCWddxZVjQQ2iNvCSOA1" rel="stylesheet" />
 
-  
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+    <style>
+        .table-responsive {
+            overflow-x: hidden;
+        }
+    </style>
 
     <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="gtag.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-174163766-1"></script>
     <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
 
-  gtag('config', 'UA-174163766-1');
+        gtag('config', 'UA-174163766-1');
     </script>
 
-
+    <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
 </head>
 
+<body>
 
+    <div id="wrapper">
 
+        <!-- Navigation -->
+        <nav class="navbar navbar-default navbar-static-top" role="navigation" style="margin-bottom: 0">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="/StudPortal">بوابة الطالب</a>
+            </div>
+            <!-- /.navbar-header -->
 
-<body ontouchstart="">
-    <header id="header" id="home">
-        <div class="container main-menu">
-            <div class="row align-items-center justify-content-between d-flex">
-                <div id="logo" class="animated fadeInLeft">
-                    <a href="/"><img src="/Content/img/logo.png" alt="" title="" /></a>
-                </div>
-
-                <nav id="nav-menu-container" style="float:right">
-                    <ul class="nav-menu">
-                        <li><a href="/Home" class="padding" style="font-size:18px">الرئيسية</a></li>
-                            <li><a href="/Account/Login" class="primary-btn text-uppercase login animated fadeIn" style="font-size:14px">دخول الطلاب</a></li>
-                            <li><a href="/Account/Register" class="primary-btn text-uppercase login animated fadeIn" style="font-size:14px">تسجيل طالب جديد</a></li>
-
+            <ul class="nav navbar-top-links navbar-right" style="float:left !important">
+                <!-- /.dropdown -->
+                <li class="dropdown">
+                    <a class="dropdown-toggle" data-toggle="dropdown" href="#">
+                        مرحبا ضياء مختار عليش ابوزيد <i class="fa fa-user fa-fw"></i> <i class="fa fa-caret-down"></i>
+                    </a>
+                    <ul class="dropdown-menu dropdown-user">
+                        <li>
+                            <a href="/Account/Logout"><i class="fa fa-sign-out fa-fw"></i> تسجيل خروج</a>
+                        </li>
                     </ul>
-                </nav><!-- #nav-menu-container -->
-                <div id="logo" class="animated fadeInRight">
-                    <a href="/"><img src="/Content/img/culogo.png" alt="" title="" /></a>
+                    <!-- /.dropdown-user -->
+                </li>
+                <!-- /.dropdown -->
+            </ul>
+            <!-- /.navbar-top-links -->
+
+            <div class="navbar-default sidebar" role="navigation">
+                <div class="sidebar-nav navbar-collapse">
+                    <ul class="nav" id="side-menu">
+                        <li>
+                            <a href="/StudPortal/Index"><i class="fa fa-dashboard fa-fw"></i>الخدمات الالكترونية</a>
+                        </li>
+                        <li>
+                            <a href="/StudPortal/studprofile"><i class="fa fa-user fa-fw"></i>بيانات الطالب</a>
+                        </li>
+                        <li>
+                            <a href="/StudPortal/RequestsStatus"><i class="fa fa-user fa-fw"></i>متابعة الطلبات</a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- /.sidebar-collapse -->
+            </div>
+            <!-- /.navbar-static-side -->
+        </nav>
+
+        <div id="page-wrapper">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h1 class="page-header">الخدمات الإلكترونية</h1>
+                </div>
+                <!-- /.col-lg-12 -->
+            </div>
+            <!-- /.row -->
+
+            <div class="row">
+                <div class="col-md-4 col-sm-12 mt-4">
+                    <a href="/StudPortal/CourseRegistration/2">
+                        <h3 class="text-center course-title">خدمة التحويلات المركزية لطلاب البكالوريوس/الليسانس</h3>
+                    </a>
+                    <div class="card bg-dark text-white text-center wow zoomIn">
+                        <figure>
+                            <img class="card-img" src="/Uploads/abdf5188-72d9-4933-a888-aeb024ce28c8.png" alt="Card image" height="220">
+                            <a href="/Student/CourseDetails/2" class="text-light">
+                                <div class="card-img-overlay">
+                                    <div class="mid">
+                                        <h4 class="card-title text-center" style="text-align:center;color:white">اضغط لمعرفة المزيد</h4>
+                                    </div>
+                                </div>
+                            </a>
+                        </figure>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-12 mt-4">
+                    <a href="/StudPortal/CourseRegistration/3">
+                        <h3 class="text-center course-title">خدمة التحويلات المركزية لطلاب المؤهلات العليا</h3>
+                    </a>
+                    <div class="card bg-dark text-white text-center wow zoomIn">
+                        <figure>
+                            <img class="card-img" src="/Uploads/10ca3e7d-38e9-4726-9d21-51748447d51d.png" alt="Card image" height="220">
+                            <a href="/Student/CourseDetails/3" class="text-light">
+                                <div class="card-img-overlay">
+                                    <div class="mid">
+                                        <h4 class="card-title text-center" style="text-align:center;color:white">اضغط لمعرفة المزيد</h4>
+                                    </div>
+                                </div>
+                            </a>
+                        </figure>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-12 mt-4">
+                    <a href="/StudPortal/CourseRegistration/4">
+                        <h3 class="text-center course-title">خدمة تقديم ملفات طلاب المدن</h3>
+                    </a>
+                    <div class="card bg-dark text-white text-center wow zoomIn">
+                        <figure>
+                            <img class="card-img" src="/Uploads/90e3c91f-fe54-44ef-bb35-2cda1deb7966.png" alt="Card image" height="220">
+                            <a href="/Student/CourseDetails/4" class="text-light">
+                                <div class="card-img-overlay">
+                                    <div class="mid">
+                                        <h4 class="card-title text-center" style="text-align:center;color:white">اضغط لمعرفة المزيد</h4>
+                                    </div>
+                                </div>
+                            </a>
+                        </figure>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-12 mt-4">
+                    <a href="/StudPortal/CourseRegistration/6">
+                        <h3 class="text-center course-title">خدمة TrueMe للحصول على حسابك لمنصة Thinqi والايميل الجامعى</h3>
+                    </a>
+                    <div class="card bg-dark text-white text-center wow zoomIn">
+                        <figure>
+                            <img class="card-img" src="/Uploads/b07821dd-53bc-4e18-bdab-b2b4d21f8c99.png" alt="Card image" height="220">
+                            <a href="/Student/CourseDetails/6" class="text-light">
+                                <div class="card-img-overlay">
+                                    <div class="mid">
+                                        <h4 class="card-title text-center" style="text-align:center;color:white">اضغط لمعرفة المزيد</h4>
+                                    </div>
+                                </div>
+                            </a>
+                        </figure>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-12 mt-4">
+                    <a href="/Services/Ebook/10">
+                        <h3 class="text-center course-title">خدمة الوسائط الالكترونية لطلاب جامعة القاهرة</h3>
+                    </a>
+                    <div class="card bg-dark text-white text-center wow zoomIn">
+                        <figure>
+                            <img class="card-img" src="/Uploads/37eb03f5-641b-444f-945d-87a5c8924614.png" alt="Card image" height="220">
+                            <a href="/Student/CourseDetails/10" class="text-light">
+                                <div class="card-img-overlay">
+                                    <div class="mid">
+                                        <h4 class="card-title text-center" style="text-align:center;color:white">اضغط لمعرفة المزيد</h4>
+                                    </div>
+                                </div>
+                            </a>
+                        </figure>
+                    </div>
                 </div>
             </div>
         </div>
-    </header><!-- #header -->
-    <div>
-        
-
-
-
-<section class="search-course-area relative bg-banner">
-    <div class="overlay overlay-bg"></div>
-    <div class="container">
-        <div class="row justify-content-between align-items-center">
-            <div class="col-lg-4 col-md-6 search-course-right section-gap animated fadeIn">
-                <form class="form-wrap" action="/Account/Login?returnUrl=" method="post">
-                    <input name="__RequestVerificationToken" type="hidden" value="-_LZG0BoDoIp0FgdPj83P8yVfzyfYyiYtmK-zxTZPvORLWfYVse5kEe6-SvQ14R4UMPFtQYn0bjUr0sZa72EollrY2hbFVkuPK1_voxeyj01" />
-                    <h4 class="text-white pb-20 text-center mb-10">تسجيل الدخول</h4>
-                    <h5 class="text-white pb-20 text-right mb-10">الدخول باستخدام الرقم القومى المكون من 14 رقم أو رقم جواز السفر لغير المصريين  </h5>
-                    
-                    <input class="form-control text-box single-line" data-val="true" data-val-required="الرقم القومى / رقم جواز السفر  مطلوب" id="NationalID" maxlength="14" name="NationalID" placeholder="الرقم القومى للمصريين | Passport ID for foreign" type="text" value="" />
-                    <span class="field-validation-valid text-danger errors" data-valmsg-for="NationalID" data-valmsg-replace="true"></span>
-                    <input class="form-control" data-val="true" data-val-required="كلمة المرور مطلوبة" id="Password" name="Password" placeholder="كلمة المرور | Password" type="password" />
-                    <span class="field-validation-valid text-danger errors" data-valmsg-for="Password" data-valmsg-replace="true"></span>
-                    <span class="errors text-danger">
-                        
-                    </span>
-                    <input type="submit" value="تسجيل" class="primary-btn text-uppercase" />
-                    <p style="text-align:center;margin-top:10px;margin-bottom:5px">
-                        <a href="/Account/ForgetPassword" style="font-weight:bold;">نسيت كلمة المرور؟</a>
-                    </p>
-                    <p style="text-align:center;margin-bottom:0px">
-                        <a href="/Account/Register" style="font-weight:bold;">تسجيل عضو جديد</a>
-                    </p>
-                </form>
-            </div>
-        </div>
-    </div>
-</section>
-<!-- End search-course Area -->
 
     </div>
+    <!-- /#wrapper -->
 
-    <!-- start footer Area -->
-    <footer class="footer-area" style="padding:33px 0px">
-        <div class="container">
-            <div class="footer-bottom align-items-center justify-content-between text-center">
-                <p class="text-center" style="color: white;font-size: 15px;">
-                    &copy; مركز الخدمات الالكترونية والمعرفية 2026
-                </p>
+    <!-- Bootstrap core JavaScript-->
+    <script src="/vendor/jquery/jquery.min.js"></script>
+    <script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- Core plugin JavaScript-->
+    <script src="/vendor/jquery-easing/jquery.easing.min.js"></script>
+    <!-- Custom scripts for all pages-->
+    <script src="/sb/js/sb-admin-2.min.js"></script>
 
-            </div>
-        </div>
-    </footer>
-    <!-- End footer Area -->
-
-    <script src="/bundles/jquery?v=MZVaRGaAZivrCwFv-Q1F6rMPhQfwlY1fMhfjS2YKdJI1"></script>
+    <script src="/bundles/jquery2?v=lAWanvxuK91VI6uSCdWzhvtofm0aK0rptSpK6X6X2d01"></script>
 
     <script src="/bundles/jqueryval?v=hEGG8cMxk9p0ncdRUOJ-CnKN7NezhnPnWIvn6REucZo1"></script>
 
-    <script src="/bundles/bootstrap?v=y16wFo4RDehXzNi1DT3NZbG9Ii8hCxO5EGe0iJ9BodY1"></script>
+    <script src="/bundles/dashboard?v=DX4J2UFLC9ctkAw7N4EITPGosdA4Z5qOWB1kOSUoQNo1"></script>
 
-    <script src="/bundles/theme?v=aqOGFXnTsirgz75qrJJC2IlwobQmS_l-HRhasjbzsZo1"></script>
-
-    
-    <script>
-        new WOW().init();
-    </script>
 </body>
-</html>
 
+</html>
